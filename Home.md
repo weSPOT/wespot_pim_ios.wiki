@@ -18,7 +18,7 @@ The standard bundle id is "net.wespot.PersonalInquiryManager". If you want to pu
 
 #Step 4: define PrivateData.h
 
-Define a file PrivateData.h with the keys filed in correctly. This file contains keys to connect e.g to the Badges API
+Define a file PrivateData.h with the keys filed in correctly. This file contains keys to connect e.g to the Badges API (badges_authorization_key) or the IWE (apiKey)
 
     #ifndef PersonalInquiryManager_INQOpenBadgesKey_h
     #define PersonalInquiryManager_INQOpenBadgesKey_h
